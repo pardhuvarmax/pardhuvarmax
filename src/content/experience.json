@@ -9,13 +9,13 @@
   ],
   "experience": [
     {
-      "role": "Independent Machine Learning Researcher",
+      "role": "Independent Researcher",
       "org": "Self-employed",
       "dates": "Dec 2025 – Present",
       "points": [
-        "Investigating structural robustness, reversible behavioural learning, and parameter-efficient adaptation in neural systems.",
-        "Developing frameworks for reversible adaptation, lifecycle governance, and stability analysis of learned behaviours, using modular low-rank adaptation (LoRA).",
-        "Publishing preprints and building experimental prototypes to evaluate the limits of weight-based learning."
+        "Independent research in systems, Linux, and security: operating-system internals, networking, virtualization and containers, and embedded and wireless systems.",
+        "Building low-level prototypes and experimental setups in Rust, C/C++, and Bash to test how systems behave, fail, and can be hardened.",
+        "Also studying structural robustness and reversible adaptation in learned systems; publishing preprints and open-sourcing the experiments."
       ]
     },
     {
