@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "date": "2026-12",
+      "text": "Released n-body: direct and Barnes-Hut N-body solvers with a measured accuracy and scaling study (manuscript in preparation)."
+    },
+    {
       "date": "2026-10",
       "text": "Kernel Borderlands preprint posted on Preprints.org."
     },

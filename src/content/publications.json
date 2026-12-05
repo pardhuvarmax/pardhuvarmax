@@ -33,6 +33,34 @@
       "cards": "high-performance, linux internals, trustworthy"
     },
     {
+      "title": "Accuracy and Parallel Scaling of Direct and Barnes–Hut N-Body Solvers: A Validated Case Study on a Two-Galaxy Encounter",
+      "authors": "P. S. R. V. Konduru",
+      "venue": "Manuscript in preparation. Code, data and the full manuscript are public on GitHub.",
+      "year": "2026",
+      "status": "In preparation",
+      "url": "https://github.com/pardhuvarmax/n-body/blob/main/docs/paper/nbody.pdf",
+      "linkLabel": "Manuscript (PDF)",
+      "code": "https://github.com/pardhuvarmax/n-body",
+      "tags": "HPC, N-body, OpenMP, Barnes-Hut, Performance",
+      "news": [
+        {
+          "date": "2026-12-05",
+          "text": "Release v1.0.0 archived on Zenodo, with one citable DOI that always points to the latest version.",
+          "link": "https://doi.org/10.5281/zenodo.24866500",
+          "linkLabel": "Zenodo"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Code, benchmarks and the full manuscript released in the public n-body repository.",
+          "link": "https://github.com/pardhuvarmax/n-body",
+          "linkLabel": "Repository"
+        }
+      ],
+      "cover": "/uploads/pubs/nbody.webp",
+      "cards": "high-performance",
+      "doi": "10.5281/zenodo.24866500"
+    },
+    {
       "title": "On the Structural Limitations of Weight-Based Neural Adaptation and the Role of Reversible Behavioral Learning",
       "authors": "P. S. R. V. Konduru",
       "venue": "arXiv:2603.02934 [cs.LG, cs.AI], 2026. Also archived at Zenodo, doi:10.5281/zenodo.18761938",

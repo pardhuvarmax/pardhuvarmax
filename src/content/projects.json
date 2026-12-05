@@ -98,6 +98,49 @@
       "cards": "linux internals, operating systems, open source, arch & void"
     },
     {
+      "name": "n-body",
+      "description": "Direct and Barnes-Hut N-body solvers (C++20, OpenMP), validated against Kepler and REBOUND, with a measured study of accuracy and scaling on a hybrid P/E-core CPU.",
+      "lang": "C++, Python, CUDA, Shell",
+      "url": "https://github.com/pardhuvarmax/n-body",
+      "featured": false,
+      "status": "Research",
+      "date": "2026-12",
+      "tags": [
+        "hpc",
+        "n-body",
+        "barnes-hut",
+        "openmp",
+        "parallel-computing",
+        "performance-engineering",
+        "cuda",
+        "reproducible-research",
+        "open-source"
+      ],
+      "body": "## What it is\n\nn-body is a compact C++20 / OpenMP N-body code and a measured study of it. It integrates softened Newtonian gravity with a kick-drift-kick leapfrog and offers three force solvers: direct O(N²) summation (serial and OpenMP), and a Barnes-Hut octree with optional quadrupole moments. A two-galaxy encounter is the test problem; the point of the project is the solvers: how accurate they are, what they cost, and how they scale on a laptop CPU that mixes performance and efficiency cores.\n\n## What it shows\n\n- **Validated.** Second-order convergence on the Kepler problem, a timestep study, and a force and trajectory cross-check against REBOUND on identical initial conditions.\n- **Hybrid cores.** On a 24-core Intel Core Ultra 9 (8 P + 16 E cores) one E-core is 4.1× slower than a P-core. In P-core equivalents the 24-thread direct solver reaches 77% of its ceiling; the textbook efficiency against one serial run would suggest about 37%.\n- **Accuracy against cost.** At N = 2.56·10⁵ and θ = 0.5 Barnes-Hut is about 40× faster than direct summation. Quadrupole moments cut the force error about 6× for a few percent to 29% more time.\n- **Where the time goes.** Visiting targets in tree order makes the traversal up to 5.4× faster with bitwise-identical forces; the serial tree build then dominates, and a parallel build cuts it by about 2.8×.\n- **Other measurements.** Array layout, single precision (the energy error of a full encounter is unchanged), a roofline analysis, a CUDA kernel on a Colab T4, and a negative result for individual timesteps.\n- **Physics checks.** Dynamical friction against Chandrasekhar's formula, relaxation against N, and a multi-seed merger sweep, which also shows that single merger runs are chaotic.\n\n## Reproducing it\n\nEverything is in the repository: the solvers, configurations, benchmark CSVs, scripts that regenerate every figure, a ParaView pipeline for the 4K renders, and the manuscript with its LaTeX source. The galaxy model is a simplified toy, and the work makes no new astrophysical claim.",
+      "install": "cmake -S . -B build -DCMAKE_CXX_COMPILER=/usr/bin/g++ && cmake --build build -j\n./build/nbody run --config configs/default.cfg",
+      "links": [
+        {
+          "label": "Paper (PDF)",
+          "href": "https://github.com/pardhuvarmax/n-body/blob/main/docs/paper/nbody.pdf"
+        },
+        {
+          "label": "Benchmark data",
+          "href": "https://github.com/pardhuvarmax/n-body/tree/main/output/exp"
+        },
+        {
+          "label": "GPU kernel",
+          "href": "https://github.com/pardhuvarmax/n-body/tree/main/gpu"
+        },
+        {
+          "label": "Zenodo (DOI)",
+          "href": "https://doi.org/10.5281/zenodo.24866500"
+        }
+      ],
+      "relatedPosts": [],
+      "cover": "/uploads/pubs/nbody.webp",
+      "cards": "high-performance"
+    },
+    {
       "name": "rlae-research",
       "description": "Runtime low-rank adaptive environments: reversible, modular learning with externalised, auditable behavioural adaptation.",
       "lang": "Python, Jupyter, LaTeX",
