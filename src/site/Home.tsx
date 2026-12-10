@@ -640,7 +640,7 @@ function Writing() {
   return (
     <section id="writing" className="wrap sec">
       <SectionHead kicker="05 · Writing" title={<>From the <em>blog</em></>}>
-        Working notes on systems, security and learned systems.
+        Working notes on HPC, simulation, systems and security.
       </SectionHead>
       {latest.length === 0 ? (
         <p className="muted">No posts yet.</p>

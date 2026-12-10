@@ -5,6 +5,10 @@
       "items": "C, C++, Rust, Go, Python, JavaScript/TypeScript, SQL, Bash, x86-64 assembly"
     },
     {
+      "label": "HPC & scientific computing",
+      "items": "Parallel computing, numerical methods, N-body and Barnes-Hut solvers, performance scaling, GPU architectures (learning), computational modelling & simulation"
+    },
+    {
       "label": "Systems & security",
       "items": "Linux internals, eBPF, kernel security, reverse engineering, exploit development, VAPT, threat modelling"
     },

@@ -13,9 +13,9 @@
       "org": "Self-employed",
       "dates": "Dec 2025 – Present",
       "points": [
-        "Independent research in systems, Linux, and security: operating-system internals, networking, virtualization and containers, and embedded and wireless systems.",
-        "Building low-level prototypes and experimental setups in Rust, C/C++, and Bash to test how systems behave, fail, and can be hardened.",
-        "Also studying structural robustness and reversible adaptation in learned systems; publishing preprints and open-sourcing the experiments."
+        "Independent research in high-performance computing and computational science: parallel numerical solvers, performance scaling and validation.",
+        "Grounded in systems work: Linux and operating-system internals, networking, virtualization and embedded systems, with prototypes in Rust, C/C++ and Bash to test how systems behave, fail and can be hardened.",
+        "Also studying machine learning for scientific computing and the reliability of learned systems; publishing preprints and open-sourcing the experiments."
       ]
     },
     {

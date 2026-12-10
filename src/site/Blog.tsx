@@ -24,7 +24,7 @@ export default function Blog() {
       <Reveal className="page-head">
         <span className="kicker">Writing</span>
         <h1>Notes &amp; <em>essays</em></h1>
-        <p className="sec-lede">Working notes on systems security, high-performance computing and the reliability of learned systems.</p>
+        <p className="sec-lede">Working notes on high-performance computing, scientific simulation, systems and security.</p>
       </Reveal>
 
       <div className="filters">
