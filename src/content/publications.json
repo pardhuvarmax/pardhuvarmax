@@ -35,9 +35,9 @@
     {
       "title": "Accuracy and Parallel Scaling of Direct and Barnes–Hut N-Body Solvers: A Validated Case Study on a Two-Galaxy Encounter",
       "authors": "P. S. R. V. Konduru",
-      "venue": "Manuscript in preparation. Code, data and the full manuscript are public on GitHub.",
+      "venue": "Preprint Released. Code, data and the full manuscript are public on GitHub.",
       "year": "2026",
-      "status": "In preparation",
+      "status": "Preprint",
       "url": "https://github.com/pardhuvarmax/n-body/blob/main/docs/paper/nbody.pdf",
       "linkLabel": "Manuscript (PDF)",
       "code": "https://github.com/pardhuvarmax/n-body",
@@ -54,11 +54,19 @@
           "text": "Code, benchmarks and the full manuscript released in the public n-body repository.",
           "link": "https://github.com/pardhuvarmax/n-body",
           "linkLabel": "Repository"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Live on Preprints.org as a Preprint, with citable DOI that always points to latest version and v1.",
+          "link": "https://doi.org/10.20944/preprints202612.0917.v1",
+          "linkLabel": "preprint DOI"
         }
       ],
       "cover": "/uploads/pubs/nbody.webp",
       "cards": "high-performance",
-      "doi": "10.5281/zenodo.24866500"
+      "doi": "https://doi.org/10.20944/preprints202612.0917.v1",
+      "pdf": "https://www.preprints.org/frontend/manuscript/33aa8903373b544e8b20aa3944bc88cc/download_pub",
+      "abstract": "N-body gravity is a standard benchmark for high-performance computing, yet few reproducible,\nquantitative studies exist for the hybrid performance/efficiency-core CPUs of modern laptops. We\npresent a compact C++20/OpenMP code with direct summation and a Barnes–Hut octree (monopole\nor quadrupole), validated against the Kepler problem, a timestep study and REBOUND on identical\ninitial conditions. On a 24-core Intel Core Ultra 9 (8 performance + 16 efficiency cores) one efficiency\ncore is 4.1× slower than a performance core, and the 24-thread direct solver delivers 9.2 of 11.9\nperformance-core equivalents (77%). Barnes–Hut at θ = 0.5 is 40× faster than direct summation at\nN = 2.56 × 105; quadrupole moments cut the force error about 6× for up to 29% more time and\nmove the error–time Pareto front. Visiting the targets in tree order speeds up the traversal by up to\n5.4× with bitwise identical forces; the serial tree build then limits scaling, and a parallel build cuts\nits time by about 2.8×. We also quantify array layout, single precision (the energy error of a full\nencounter is unchanged), a Colab T4 GPU (FP32 7–9× the laptop CPU’s FP64, FP64 3–6× slower)\nand individual timesteps (at most 1.3× fewer pair interactions). Physical tests—dynamical friction\nagainst Chandrasekhar’s formula, relaxation against N, equilibrium spheres, and a multi-seed merger\nsweep with a resolution study—agree with theory, and show that single merger runs are chaotic and\nmisleading. The galaxy model is a simplified toy; we make no new astrophysical claim. Code and data\nare released."
     },
     {
       "title": "On the Structural Limitations of Weight-Based Neural Adaptation and the Role of Reversible Behavioral Learning",
